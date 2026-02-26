@@ -1,0 +1,42 @@
+[
+    {
+        "id": "ward1",
+        "name": "Ward 1",
+        "city": "Amravati",
+        "zone": "Rajapeth Zone",
+        "supervisorName": "Rajesh Patil",
+        "contact": "+91 98230 11223"
+    },
+    {
+        "id": "ward2",
+        "name": "Ward 2",
+        "city": "Amravati",
+        "zone": "Rajkamal Zone",
+        "supervisorName": "Suresh Deshmukh",
+        "contact": "+91 98230 22334"
+    },
+    {
+        "id": "ward3",
+        "name": "Ward 3",
+        "city": "Amravati",
+        "zone": "Sai Nagar Zone",
+        "supervisorName": "Amit Joshi",
+        "contact": "+91 98230 33445"
+    },
+    {
+        "id": "ward4",
+        "name": "Ward 4",
+        "city": "Amravati",
+        "zone": "Panchavati Zone",
+        "supervisorName": "Vijay Kulkarni",
+        "contact": "+91 98230 44556"
+    },
+    {
+        "id": "ward5",
+        "name": "Ward 5",
+        "city": "Amravati",
+        "zone": "Sipna Zone",
+        "supervisorName": "Deepak Sawant",
+        "contact": "+91 98230 55667"
+    }
+]

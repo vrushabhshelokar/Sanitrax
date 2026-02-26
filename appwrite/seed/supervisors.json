@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Rajesh Patil",
+    "userId": "supervisor_001",
+    "wardId": "Ward 1",
+    "email": "rajesh@sanitrax.in",
+    "phone": "+919823021001",
+    "toiletsManaged": 5,
+    "wardAverageScore": 4.1
+  },
+  {
+    "name": "Suresh Deshmukh",
+    "userId": "supervisor_002",
+    "wardId": "Ward 2",
+    "email": "suresh@sanitrax.in",
+    "phone": "+919823021002",
+    "toiletsManaged": 5,
+    "wardAverageScore": 3.9
+  },
+  {
+    "name": "Amit Joshi",
+    "userId": "supervisor_003",
+    "wardId": "Ward 3",
+    "email": "amit@sanitrax.in",
+    "phone": "+919823021003",
+    "toiletsManaged": 5,
+    "wardAverageScore": 4.3
+  },
+  {
+    "name": "Vijay Kulkarni",
+    "userId": "supervisor_004",
+    "wardId": "Ward 4",
+    "email": "vijay@sanitrax.in",
+    "phone": "+919823021004",
+    "toiletsManaged": 5,
+    "wardAverageScore": 4.0
+  },
+  {
+    "name": "Deepak Sawant",
+    "userId": "supervisor_005",
+    "wardId": "Ward 5",
+    "email": "deepak@sanitrax.in",
+    "phone": "+919823021005",
+    "toiletsManaged": 5,
+    "wardAverageScore": 3.8
+  }
+]

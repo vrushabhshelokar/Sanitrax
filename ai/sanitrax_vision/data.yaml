@@ -1,0 +1,18 @@
+path: .
+
+train: images/train
+val: images/train
+
+names:
+  0: Washroom
+  1: clean_basin
+  2: clean_indian
+  3: clean_urinal
+  4: clean_western
+  5: damage
+  6: dirty_basin
+  7: dirty_floor
+  8: dirty_indian
+  9: dirty_urinal
+  10: dirty_western
+  11: garbage

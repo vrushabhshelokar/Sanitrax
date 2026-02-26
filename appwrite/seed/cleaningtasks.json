@@ -1,0 +1,68 @@
+[
+    {
+        "id": "task_001",
+        "toiletId": "101",
+        "assignedTo": "cleaner_001",
+        "taskTitle": "Clean dirty floor",
+        "taskDescription": "Heavy dirt detected on floor area",
+        "category": "floor",
+        "priority": "high",
+        "status": "pending",
+        "source": "AI"
+    },
+    {
+        "id": "task_002",
+        "toiletId": "101",
+        "assignedTo": "cleaner_002",
+        "taskTitle": "Clean urinal stains",
+        "taskDescription": "Urinal stains detected by vision model",
+        "category": "urinal",
+        "priority": "medium",
+        "status": "pending",
+        "source": "AI"
+    },
+    {
+        "id": "task_003",
+        "toiletId": "102",
+        "assignedTo": "cleaner_003",
+        "taskTitle": "Clean western toilet seat",
+        "taskDescription": "Stains detected on western seat",
+        "category": "western",
+        "priority": "high",
+        "status": "pending",
+        "source": "AI"
+    },
+    {
+        "id": "task_004",
+        "toiletId": "102",
+        "assignedTo": "cleaner_004",
+        "taskTitle": "Clean wash basin",
+        "taskDescription": "Basin not cleaned properly",
+        "category": "basin",
+        "priority": "low",
+        "status": "pending",
+        "source": "AI"
+    },
+    {
+        "id": "task_005",
+        "toiletId": "103",
+        "assignedTo": "cleaner_002",
+        "taskTitle": "Remove garbage",
+        "taskDescription": "Garbage detected in corner",
+        "category": "others",
+        "priority": "high",
+        "status": "pending",
+        "source": "AI"
+    },
+    {
+        "id": "task_006",
+        "toiletId": "103",
+        "assignedTo": "cleaner_001",
+        "taskTitle": "Manual inspection",
+        "taskDescription": "Routine supervisor inspection",
+        "category": "others",
+        "priority": "low",
+        "status": "pending",
+        "source": "manual"
+    }
+]

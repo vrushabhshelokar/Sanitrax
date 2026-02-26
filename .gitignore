@@ -1,0 +1,25 @@
+#VISION_MODELS_DATASET
+ai/sanitrax_vision/dataset/
+ai/sanitrax_vision/images/
+ai/sanitrax_vision/labels/
+
+node_modules/
+
+#env
+*.env
+
+# macOS
+.DS_Store
+
+#venv
+*.venv/
+
+# IDEs and editors
+.vscode/
+
+# Logs
+*.log
+
+# Distribution 
+build/
+dist/
