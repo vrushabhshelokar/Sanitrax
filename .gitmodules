@@ -1,0 +1,6 @@
+[submodule "sanitrax_user_site"]
+	path = sanitrax_user_site
+	url = git@github.com:Vrushabhshelokar/sanitrax_user_site.git
+[submodule "sanitrax_staff"]
+	path = sanitrax_staff
+	url = git@github.com:Vrushabhshelokar/cleaner_app.git

@@ -22,8 +22,8 @@ appwrite tables-db create-string-column --database-id $DATABASE_ID --table-id $T
 appwrite tables-db create-string-column --database-id $DATABASE_ID --table-id $TABLE_ID --key toiletId --size 50 --required true
 
 # images (stored in appwrite storage)
-appwrite tables-db create-string-column --database-id $DATABASE_ID --table-id $TABLE_ID --key beforeImageUrl --size 500 --required true
-appwrite tables-db create-string-column --database-id $DATABASE_ID --table-id $TABLE_ID --key afterImageUrl --size 500 --required false
+appwrite tables-db create-string-column --database-id $DATABASE_ID --table-id $TABLE_ID --key beforeImageUrl --size 5000 --required false
+appwrite tables-db create-string-column --database-id $DATABASE_ID --table-id $TABLE_ID --key afterImageUrl --size 5000 --required false
 
 # uploader
 appwrite tables-db create-string-column --database-id $DATABASE_ID --table-id $TABLE_ID --key uploadedBy --size 50 --required true
